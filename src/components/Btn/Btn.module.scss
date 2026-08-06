@@ -1,0 +1,32 @@
+.btn {
+  display: flex;
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.57em;
+  font-size: 1.36rem;
+  width: 8.2em;
+  height: 2.42em;
+  transition: all 300ms;
+}
+
+.btn:hover,
+.btn:focus {
+  transform: scale(1.1);
+  filter: brightness(1.1);
+}
+
+.btn--white {
+  background-color: white;
+  color: #374151;
+}
+
+.btn--blue {
+  background-color: #5093e2;
+  color: #fff;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+}
