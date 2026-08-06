@@ -1,0 +1,37 @@
+.content {
+  background-color: #1a1b21;
+  text-align: center;
+  padding: 2rem 3.4rem 3.22rem;
+}
+
+.name {
+  color: white;
+  font-size: 2.44rem;
+}
+
+.content > .name {
+  margin-bottom: 0.58rem;
+}
+
+.job {
+  color: #f3bf99;
+  font-size: 1.25rem;
+}
+
+.content > .job {
+  margin-bottom: 0.87rem;
+}
+
+.website {
+  color: #f5f5f5;
+}
+
+.content > .website {
+  margin-bottom: 1.46rem;
+}
+
+.btns {
+  display: flex;
+  justify-content: center;
+  column-gap: 1.66rem;
+}
